@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm AbdulAziz Alanzi
+# Hi 👋, I'm AbdulAziz Alenzy
 
 ### Full-Stack Developer & Cybersecurity Practitioner
 
